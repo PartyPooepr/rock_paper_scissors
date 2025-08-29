@@ -33,3 +33,6 @@ function getHumanChoice() {
     return humanChoice;
 }
 
+// variables for scores for both computer and human
+let humanScore = 0;
+let computerScore = 0;
