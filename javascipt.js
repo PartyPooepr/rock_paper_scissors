@@ -18,19 +18,8 @@ function getComputerChoice(max=3) {
 
 // function to ask human for their choice
 function getHumanChoice() {
-    let humanChoice;
-    let humanInteger = prompt("Please enter your choice in the game\n1 - Rock\n2 - Paper\n3 - Scissors");
-// now assign the human chosen number to either rock, paper or scissors
-    if ( humanInteger == 1) {
-        humanChoice = 'Rock';
-    }
-    else if (humanInteger == 2) {
-        humanChoice = 'Paper';
-    }
-    else if (humanInteger == 3) {
-        humanChoice = 'Scissors';
-    }
-    return humanChoice;
+    let humanChoice = prompt("Please enter your choice in the game\nRock\nPaper\nScissors");
+    return humanChoice.toLowerCase()
 }
 
 // variables for scores for both computer and human
