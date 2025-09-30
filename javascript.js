@@ -74,5 +74,21 @@ buttons.forEach((button) => {
         let humanChoice = button.id;
         let computerChoice = getComputerChoice();
         playRound(humanChoice, computerChoice);
+        firstToFive(humanScore, computerScore);
     });
 });
+
+function firstToFive(humanScore, computerScore) {
+
+    // select winner
+    const winner = document.querySelector('#winner');
+
+    let diff = Math.abs(humanScore - computerScore);
+
+    if (humanScore === 5) {
+        winner.textContent = `Human Won with a difference of ${diff}!`
+    }
+    else if (computerScore === 5) {
+        winner.textContent = `Computer Won with a difference of ${diff}!`
+    };
+};
