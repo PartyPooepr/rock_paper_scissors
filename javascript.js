@@ -21,39 +21,48 @@ let humanScore = 0;
 let computerScore = 0;
 
 function playRound(humanChoice, computerChoice) {
-    //select the div for the score board
-    const div = document.querySelector('div'); 
+    // select the result for the choices of human and computer
+    const result = document.querySelector('#result'); 
+
+    // select the result of runscore
+    const runscore = document.querySelector('#runscore');
 
     // conditional to find winner and increase the score of the winner
     if (humanChoice == 'rock' && computerChoice == 'paper') {
         computerScore ++;
-        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        result.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        runscore.textContent = `Score => Computer: ${computerScore} | Human: ${humanScore}`;
     }
     else if (humanChoice == 'rock' && computerChoice == 'scissors') {
         humanScore ++;
-        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
-
+        result.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+        runscore.textContent = `Score => Human: ${humanScore} | Computer: ${computerScore}`;
     }
     else if (humanChoice == 'paper' && computerChoice == 'scissors') {
         computerScore ++;
-        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        result.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        runscore.textContent = `Score => Computer: ${computerScore} | Human: ${humanScore}`;
 
     }
     else if (humanChoice == 'paper' && computerChoice == 'rock') {
         humanScore ++;
-        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
-
+        result.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+        runscore.textContent = `Score => Human: ${humanScore} | Computer: ${computerScore}`;
     }
     else if (humanChoice == 'scissors' && computerChoice == 'paper') {
         humanScore ++;
-        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+        result.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+        runscore.textContent = `Score => Human: ${humanScore} | Computer: ${computerScore}`;
     }
     else if (humanChoice == 'scissors' && computerChoice == 'rock') {
         computerScore ++;
-        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        result.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        runscore.textContent = `Score => Computer: ${computerScore} | Human: ${humanScore}`;
+
     }
     else {
-        div.textContent = `Computer: ${computerChoice} vs Human: ${humanChoice}`;
+        result.textContent = `It's a dang tie! => Both picked ${computerChoice}`;
+        runscore.textContent = `Score => Computer: ${computerScore} | Human: ${humanScore}`;
     }
 };
 
