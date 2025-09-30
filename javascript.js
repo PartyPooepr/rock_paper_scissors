@@ -20,42 +20,40 @@ function getComputerChoice(max=3) {
 let humanScore = 0;
 let computerScore = 0;
 
-// function to play out one round of RPS
 function playRound(humanChoice, computerChoice) {
+    //select the div for the score board
+    const div = document.querySelector('div'); 
+
     // conditional to find winner and increase the score of the winner
     if (humanChoice == 'rock' && computerChoice == 'paper') {
-        computerScore += 1;
-        console.log("Computer wins!");
-        console.log(`Computer: ${computerChoice} vs Human: ${humanChoice}`)
+        computerScore ++;
+        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
     }
     else if (humanChoice == 'rock' && computerChoice == 'scissors') {
-        humanScore += 1;
-        console.log("Human wins!");
-        console.log(`Human: ${humanChoice} vs Computer: ${computerChoice}`)
+        humanScore ++;
+        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+
     }
     else if (humanChoice == 'paper' && computerChoice == 'scissors') {
-        computerScore += 1;
-        console.log("Computer wins!");
-        console.log(`Computer: ${computerChoice} vs Human: ${humanChoice}`)
+        computerScore ++;
+        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
+
     }
     else if (humanChoice == 'paper' && computerChoice == 'rock') {
-        humanScore += 1;
-        console.log("Human wins!");
-        console.log(`Human: ${humanChoice} vs Computer: ${computerChoice}`)
+        humanScore ++;
+        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
+
     }
     else if (humanChoice == 'scissors' && computerChoice == 'paper') {
-        humanScore += 1;
-        console.log("Human wins!");
-        console.log(`Human: ${humanChoice} vs Computer: ${computerChoice}`)
+        humanScore ++;
+        div.textContent = `Human wins! => Human: ${humanChoice} vs Computer: ${computerChoice}`;
     }
     else if (humanChoice == 'scissors' && computerChoice == 'rock') {
-        computerScore += 1;
-        console.log("Computer wins!");
-        console.log(`Computer: ${computerChoice} vs Human: ${humanChoice}`)
+        computerScore ++;
+        div.textContent = `Computer wins! => Computer: ${computerChoice} vs Human: ${humanChoice}`;
     }
     else {
-        console.log("It's a tie")
-        console.log(`Computer: ${computerChoice} vs Human: ${humanChoice}`)
+        div.textContent = `Computer: ${computerChoice} vs Human: ${humanChoice}`;
     }
 };
 
